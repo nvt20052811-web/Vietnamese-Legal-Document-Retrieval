@@ -1,0 +1,202 @@
+[
+  {
+    "qid": 11100,
+    "question": "Nhiệm vụ của cơ quan tham mưu trình soạn thảo văn bản quy phạm pháp luật Bộ Giao thông vận tải đối với tiếp nhận, xử lý dự thảo văn bản như thế nào?",
+    "relevant_laws": [
+      21801,
+      21803
+    ]
+  },
+  {
+    "qid": 750,
+    "question": "Chào luật sư. Nhà mình trước đây có cho một người quen mượn sổ đỏ và người đó đã mang đi cầm cố và bây giờ mình muốn lấy lại sổ đỏ đó thì phải làm như nào cho thuận tiện nhất?",
+    "relevant_laws": [
+      53085,
+      53075,
+      52875
+    ]
+  },
+  {
+    "qid": 1924,
+    "question": "Người làm chứng phải cam đoan như thế nào tại phiên tòa hình sự?",
+    "relevant_laws": [
+      51734
+    ]
+  },
+  {
+    "qid": 10150,
+    "question": "Người tham gia vào Hội đồng thi hành án tử hình được hưởng những quyền lợi gì?",
+    "relevant_laws": [
+      14895
+    ]
+  },
+  {
+    "qid": 5013,
+    "question": "Ai có thẩm quyền hủy bỏ áp dụng biện pháp tạm giữ người theo thủ tục hành chính?",
+    "relevant_laws": [
+      15169,
+      15161,
+      15157,
+      58398
+    ]
+  },
+  {
+    "qid": 9852,
+    "question": "Lập dự toán, quyết toán tiền bảo đảm tài chính để thi hành án được quy định như thế nào?",
+    "relevant_laws": [
+      12192
+    ]
+  },
+  {
+    "qid": 11585,
+    "question": "Sản phẩm đặt cược đối với đặt cược đua ngựa, đặt cược đua chó là gì?",
+    "relevant_laws": [
+      25488
+    ]
+  },
+  {
+    "qid": 8267,
+    "question": "Thạc sĩ đi tập sự viên chức được hưởng mức lương bao nhiêu?",
+    "relevant_laws": [
+      50511,
+      57914
+    ]
+  },
+  {
+    "qid": 6579,
+    "question": "Hóa đơn xuất cho công đoàn cơ sở không có mã số thuế có hợp lệ hay không?",
+    "relevant_laws": [
+      1777
+    ]
+  },
+  {
+    "qid": 7078,
+    "question": "Trong trường hợp giấy phép thăm dò nước dưới đất bị đình chỉ hiệu lực, thời gian đình chỉ tối đa sẽ là bao lâu?",
+    "relevant_laws": [
+      41871
+    ]
+  },
+  {
+    "qid": 13747,
+    "question": "Tội vi phạm việc kê biên tài sản được quy định như thế nào theo Bộ luật Hình sự 2015?",
+    "relevant_laws": [
+      56829
+    ]
+  },
+  {
+    "qid": 4194,
+    "question": "Có bắt buộc phải có giấy khám sức khỏe khi nhận người lao động 13 tuổi không?",
+    "relevant_laws": [
+      54341
+    ]
+  },
+  {
+    "qid": 7403,
+    "question": "Cập nhật cơ sở dữ liệu quốc gia về khoa học và công nghệ tuân theo nguyên tắc gì?",
+    "relevant_laws": [
+      44399,
+      57998
+    ]
+  },
+  {
+    "qid": 13932,
+    "question": "Việc gia hạn giấy phép xây dựng được quy định như thế nào?",
+    "relevant_laws": [
+      57061
+    ]
+  },
+  {
+    "qid": 451,
+    "question": "Người lao động nhận con nuôi có được hưởng trợ cấp một lần?",
+    "relevant_laws": [
+      57535
+    ]
+  },
+  {
+    "qid": 10077,
+    "question": "Việc định hướng nghề nghiệp trước khi tái hòa nhập cộng đồng cho phạm nhân được thực hiện như thế nào?",
+    "relevant_laws": [
+      13731
+    ]
+  },
+  {
+    "qid": 6701,
+    "question": "Đất do cơ sở tôn giáo sử dụng có phải đóng thuế đất phi nông nghiệp không?",
+    "relevant_laws": [
+      29660
+    ]
+  },
+  {
+    "qid": 1698,
+    "question": "Những trường hợp nào không được bổ nhiệm giám định viên tư pháp?",
+    "relevant_laws": [
+      13409
+    ]
+  },
+  {
+    "qid": 14531,
+    "question": "Trình tự thực hiện thủ tục để trường trung học hoạt động giáo dục được quy định như thế nào?",
+    "relevant_laws": [
+      25296
+    ]
+  },
+  {
+    "qid": 1768,
+    "question": "1. Anh rể có được thăm em vợ tại trại giam hay không?",
+    "relevant_laws": [
+      14194
+    ]
+  },
+  {
+    "qid": 16262,
+    "question": "Danh tính điện tử người nước ngoài bao gồm những thông tin gì?",
+    "relevant_laws": [
+      44123
+    ]
+  },
+  {
+    "qid": 12140,
+    "question": "Nội quy lao động có hiệu lực sau bao nhiêu ngày kể từ ngày cơ quan nhà nước có thẩm quyền nhận được đầy đủ hồ sơ đăng ký?",
+    "relevant_laws": [
+      54315,
+      54317
+    ]
+  },
+  {
+    "qid": 3091,
+    "question": "Cá nhân là chủ sở hữu công ty TNHH một thành viên có những quyền gì?",
+    "relevant_laws": [
+      55513
+    ]
+  },
+  {
+    "qid": 4661,
+    "question": "Chủ nhà có được phép tăng giá thuê nhà sau khi cải tạo lại nhà ở không?",
+    "relevant_laws": [
+      54545
+    ]
+  },
+  {
+    "qid": 6007,
+    "question": "Vũ trường không kinh doanh thường xuyên thì có bị thu hồi Giấy phép đủ điều kiện kinh doanh hay không?",
+    "relevant_laws": [
+      36808
+    ]
+  },
+  {
+    "qid": 10539,
+    "question": "Danh mục bệnh động vật trên cạn phải công bố dịch danh mục bệnh truyền lây giữa động vật và người; danh mục bệnh động vật cấm giết mổ, chữa bệnh được quy định như thế nào?",
+    "relevant_laws": [
+      17172,
+      17182
+    ]
+  },
+  {
+    "qid": 13931,
+    "question": "Thẩm quyền cấp, điều chỉnh, gia hạn, cấp lại và thu hồi giấy phép xây dựng được quy định như thế nào?",
+    "relevant_laws": [
+      57065,
+      4051
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+# Track large JSON datasets with Git LFS
+data/legal_corpus.json filter=lfs diff=lfs merge=lfs -text
+data/processed/chunked/chunk_corpus.json filter=lfs diff=lfs merge=lfs -text
+data/processed/corpus.json filter=lfs diff=lfs merge=lfs -text

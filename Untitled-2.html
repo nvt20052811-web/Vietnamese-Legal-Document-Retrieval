@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Trợ lý AI Hỗ trợ Tra cứu & Phân tích Pháp luật Việt Nam</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  
+  <!-- Reveal.js Core CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+  
+  <style>
+    :root {
+      /* Đồng bộ chung 1 tông màu nền chuẩn duy nhất lấy từ Slide 1 */
+      --bg-color-1: #0B132B;
+      --bg-color-2: #1C2541;
+      --accent-color: #64DFDF;
+      --accent-secondary: #48CAE4;
+      --text-main: #F8F9FA;
+      --text-muted: #ADB5BD;
+      --card-bg: rgba(255, 255, 255, 0.05);
+      --card-border: rgba(100, 223, 223, 0.2);
+    }
+
+    /* Thiết lập màu nền toàn bộ các Slide đồng nhất 100% */
+    .reveal-viewport {
+      background: radial-gradient(circle at center, var(--bg-color-2) 0%, var(--bg-color-1) 100%) !important;
+    }
+
+    .reveal {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+    }
+
+    .reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+      color: #FFFFFF;
+      text-transform: none;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .reveal h2 {
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      color: var(--accent-color);
+      border-bottom: 2px solid var(--card-border);
+      padding-bottom: 10px;
+    }
+
+    /* Custom Layout Components */
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      text-align: left;
+    }
+
+    .grid-4col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      backdrop-filter: blur(4px);
+    }
+
+    .card-title {
+      color: var(--accent-color);
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    ul.clean-list {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    ul.clean-list li {
+      position: relative;
+      padding-left: 25px;
+      margin-bottom: 12px;
+      font-size: 0.85em;
+      line-height: 1.5;
+    }
+
+    ul.clean-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent-color);
+      font-size: 1.2em;
+    }
+
+    /* Flow Diagrams */
+    .flow-step {
+      background: rgba(100, 223, 223, 0.1);
+      border: 1px solid var(--accent-color);
+      border-radius: 8px;
+      padding: 10px;
+      margin: 8px 0;
+      text-align: center;
+      font-size: 0.8em;
+      font-weight: 600;
+    }
+
+    .arrow-down {
+      text-align: center;
+      color: var(--accent-secondary);
+      font-size: 1em;
+      margin: -4px 0;
+    }
+
+    /* Chat Mockup */
+    .chat-container {
+      background: #0D1B2A;
+      border-radius: 10px;
+      padding: 15px;
+      border: 1px solid #415A77;
+      font-size: 0.75em;
+      text-align: left;
+    }
+
+    .chat-msg {
+      margin-bottom: 12px;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .user-msg {
+      background: #1B263B;
+      border-left: 3px solid #E0E1DD;
+    }
+
+    .bot-msg {
+      background: #000814;
+      border-left: 3px solid var(--accent-color);
+    }
+
+    .bot-section-title {
+      color: var(--accent-color);
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    /* Speaker Notes display styling */
+    .reveal aside.notes {
+      display: none;
+    }
+
+    .title-subtitle {
+      color: var(--accent-secondary);
+      font-size: 1.2em;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- SLIDE 1 -->
+      <section>
+        <div class="grid-2col">
+          <div>
+            <h1 style="font-size: 2.2em; text-align: left;">Trợ lý AI hỗ trợ tra cứu và phân tích pháp luật Việt Nam</h1>
+            <div class="title-subtitle">Kết hợp NLP + Deep Learning + RAG</div>
+            <hr style="border-color: var(--accent-color); margin: 20px 0;">
+            <ul class="clean-list">
+              <li>Hệ thống AI hỗ trợ tra cứu thông tin pháp luật Việt Nam</li>
+              <li>Hiểu các tình huống pháp lý được mô tả bằng ngôn ngữ tự nhiên</li>
+              <li>Xác định vấn đề pháp lý liên quan và các quy định có thể áp dụng</li>
+              <li>Giải thích mức xử phạt và cách thức xử lý dựa trên căn cứ pháp luật</li>
+            </ul>
+          </div>
+          <div>
+            <div class="card">
+              <div class="flow-step">Tình huống của người dùng</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">AI phân tích</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Quy định pháp luật</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Mức phạt & cách xử lý</div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Dự án của chúng em là một trợ lý AI hỗ trợ tra cứu và phân tích thông tin pháp luật Việt Nam. Người dùng có thể mô tả một tình huống bằng ngôn ngữ tự nhiên mà không cần biết trước điều luật nào liên quan. Hệ thống sẽ phân tích tình huống, xác định vấn đề pháp lý, tìm kiếm các quy định có thể áp dụng và giải thích mức xử phạt hoặc cách xử lý dựa trên các căn cứ pháp luật tương ứng.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 2 -->
+      <section>
+        <h2> Vấn đề cần giải quyết</h2>
+        <div class="grid-2col">
+          <div>
+            <ul class="clean-list">
+              <li>Văn bản pháp luật khó tiếp cận đối với người không có chuyên môn</li>
+              <li>Một tình huống có thể liên quan đến nhiều văn bản hoặc quy định</li>
+              <li>Thông tin được phân bố ở nhiều cấp: Điều → Khoản → Điểm</li>
+              <li>Các quy định pháp luật có thể được sửa đổi hoặc thay thế theo thời gian</li>
+              <li>Người dùng cần câu trả lời dễ hiểu nhưng có căn cứ pháp lý rõ ràng</li>
+            </ul>
+          </div>
+          <div>
+            <div class="card" style="text-align: center;">
+              <div style="font-style: italic; color: #FFF; margin-bottom: 10px;">"Tôi gặp tình huống này thì sao?"</div>
+              <div class="arrow-down">↓</div>
+              <div style="font-size: 0.8em; line-height: 1.8; color: var(--text-muted);">
+                Luật nào?<br>
+                Điều nào?<br>
+                Khoản nào?<br>
+                Nghị định nào?<br>
+                Còn hiệu lực không?
+              </div>
+              <div class="arrow-down">↓</div>
+              <div style="font-size: 1.8em; font-weight: bold; color: var(--accent-color);">????</div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Vấn đề không phải là pháp luật Việt Nam không có thông tin công khai. Vấn đề nằm ở việc tìm đúng quy định và hiểu được quy định đó áp dụng như thế nào đối với một tình huống cụ thể. Một người dùng có thể biết chính xác chuyện gì đã xảy ra nhưng không biết phải tìm ở văn bản nào, điều nào hay khoản nào.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 3 -->
+      <section>
+        <h2>Từ tình huống thực tế đến câu trả lời pháp lý</h2>
+        <div class="grid-2col">
+          <div>
+            <p style="font-size: 0.85em; text-align: left; margin-bottom: 15px;">Người dùng thường mô tả sự việc, chứ không sử dụng thuật ngữ pháp lý. Hệ thống cần chuyển đổi:</p>
+            <ul class="clean-list">
+              <li>Tôi đang gặp vấn đề pháp lý gì?</li>
+              <li>Điều khoản/quy định nào có thể áp dụng?</li>
+              <li>Tôi có thể bị xử lý như thế nào?</li>
+              <li>Mọi câu trả lời quan trọng cần đi kèm căn cứ pháp lý.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="card">
+              <div style="background: rgba(255,255,255,0.1); padding: 8px; border-radius: 5px; font-size: 0.8em; margin-bottom: 5px;">"Tôi cho bạn mượn xe, nhưng người đó đem bán luôn."</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Vấn đề pháp lý là gì?</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Quy định nào áp dụng?</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Mức phạt / xử lý?</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="background: var(--accent-color); color: #000;">Căn cứ pháp lý</div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Từ vấn đề này, chúng em xác định ba câu hỏi cốt lõi cho hệ thống. Thứ nhất, tình huống đang đề cập đến vấn đề pháp lý nào. Thứ hai, những điều khoản nào có thể được áp dụng. Và cuối cùng, nếu quy định đó được áp dụng thì mức xử phạt hoặc cách xử lý có thể là gì. Đây chính là ba câu hỏi xuyên suốt toàn bộ hệ thống.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 4 -->
+      <section>
+        <h2> Các nghiên cứu hiện có</h2>
+        <div class="grid-2col">
+          <div>
+            <ul class="clean-list">
+              <li><b>Legal Question Answering:</b> trả lời câu hỏi dựa trên văn bản pháp luật</li>
+              <li><b>Legal Information Retrieval:</b> tìm kiếm văn bản/điều luật liên quan</li>
+              <li>Nghiên cứu về Sparse + Dense Retrieval trong pháp luật Việt Nam</li>
+              <li>Nghiên cứu về Synthetic Data cho bài toán truy hồi pháp luật</li>
+              <li>Các bộ dữ liệu gần đây hỗ trợ nghiên cứu Vietnamese Legal NLP</li>
+            </ul>
+          </div>
+          <div>
+            <div class="grid-4col" style="margin-bottom: 15px;">
+              <div class="card" style="padding: 10px; font-size: 0.7em;">
+                <div class="card-title">Legal QA</div>
+                Hỏi → Trả lời
+              </div>
+              <div class="card" style="padding: 10px; font-size: 0.7em;">
+                <div class="card-title">Legal Retrieval</div>
+                Query → Luật
+              </div>
+              <div class="card" style="padding: 10px; font-size: 0.7em;">
+                <div class="card-title">Legal RAG</div>
+                Retrieve → LLM
+              </div>
+              <div class="card" style="padding: 10px; font-size: 0.7em;">
+                <div class="card-title">Legal Reasoning</div>
+                Tình huống → Phân tích
+              </div>
+            </div>
+            <div style="font-size: 0.55em; text-align: left; color: var(--text-muted); line-height: 1.3;">
+              1. <b>VLQA:</b> First Comprehensive Vietnamese Dataset for Legal QA.<br>
+              2. <b>Vietnamese Legal Text Retrieval:</b> Sparse and Dense Retrieval approaches.<br>
+              3. <b>Improving Vietnamese Legal QA System:</b> Automatic Data Enrichment.<br>
+              4. <b>Improving Vietnamese Legal Document Retrieval:</b> Synthetic Data.
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Dự án được xây dựng dựa trên những nghiên cứu đã có trong lĩnh vực Vietnamese Legal NLP. Các nghiên cứu trước đã giải quyết những bài toán như hỏi đáp pháp luật, truy hồi văn bản pháp luật bằng sparse và dense retrieval, cũng như sử dụng dữ liệu tổng hợp để cải thiện mô hình. Những nghiên cứu này cung cấp cơ sở để chúng em xây dựng hệ thống của mình.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 5 -->
+      <section>
+        <h2>Khoảng trống nghiên cứu & Hướng tiếp cận</h2>
+        <div class="grid-2col">
+          <div>
+            <div class="card" style="margin-bottom: 15px;">
+              <div class="card-title">Các nghiên cứu hiện có đã chứng minh hiệu quả của:</div>
+              <ul class="clean-list" style="font-size: 0.75em;">
+                <li>Legal Information Retrieval: https://aclanthology.org/2020.coling-main.86.pdf </li>
+                <li>Legal Question Answering: https://arxiv.org/pdf/2209.14494 </li>
+                <li>RAG & Sparse + Dense Retrieval: https://arxiv.org/pdf/2409.13699 </li>
+              </ul>
+            </div>
+            <div class="card" style="border-color: var(--accent-color);">
+              <div class="card-title">Hướng tiếp cận của dự án:</div>
+              <p style="font-size: 0.75em; text-align: left; margin: 0;">Kết hợp các thành phần trên thành một pipeline bắt đầu trực tiếp từ tình huống thực tế của người dùng.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card" style="font-size: 0.75em;">
+              <div style="color: var(--text-muted); font-weight: bold; margin-bottom: 5px;">NGHIÊN CỨU HIỆN CÓ</div>
+              <div>Câu hỏi → Retrieval → Trả lời</div>
+              <hr style="border-color: var(--card-border); margin: 15px 0;">
+              <div style="color: var(--accent-color); font-weight: bold; margin-bottom: 5px;">HƯỚNG TIẾP CẬN CỦA DỰ ÁN</div>
+              <div class="flow-step">Tình huống</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Vấn đề pháp lý</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Điều khoản áp dụng</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Mức phạt / cách xử lý</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Câu trả lời + căn cứ pháp lý</div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Chúng em không đặt mục tiêu phát minh một thuật toán RAG mới. Thay vào đó, dự án tập trung vào việc kết hợp các hướng nghiên cứu hiện có thành một pipeline hoàn chỉnh hơn cho người dùng. Điểm bắt đầu của hệ thống không phải là một câu hỏi pháp lý đã được chuẩn hóa, mà là một tình huống được người dùng mô tả bằng ngôn ngữ tự nhiên.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 6 -->
+      <section>
+        <h2> Kiến trúc hệ thống đề xuất</h2>
+        <div class="grid-2col">
+          <div>
+            <ul class="clean-list" style="font-size: 0.8em;">
+              <li>Nhận tình huống được mô tả bằng ngôn ngữ tự nhiên</li>
+              <li>Mô hình Deep Learning xác định vấn đề pháp lý</li>
+              <li>Hybrid Retrieval tìm kiếm các văn bản liên quan</li>
+              <li>Reranking lựa chọn các điều khoản phù hợp nhất</li>
+              <li>LLM tạo câu trả lời dựa trên các nguồn pháp luật được truy xuất</li>
+            </ul>
+          </div>
+          <div>
+            <div class="card" style="padding: 10px;">
+              <div class="flow-step" style="margin: 2px 0;">NGƯỜI DÙNG</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="margin: 2px 0;">Phân tích tình huống</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="margin: 2px 0;">NLP / Deep Learning (Phân loại vấn đề)</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="margin: 2px 0;">Hybrid Retrieval (BM25 + Dense)</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="margin: 2px 0;">Reranking (Điều/Khoản liên quan)</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="margin: 2px 0;">LLM + RAG</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="margin: 2px 0; background: var(--accent-color); color: #000;">Kết quả (Vấn đề + Quy định + Mức phạt + Căn cứ)</div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Kiến trúc hệ thống gồm nhiều tầng. Đầu tiên, hệ thống tiếp nhận và xử lý tình huống. Sau đó, mô hình Deep Learning xác định vấn đề pháp lý liên quan. Kết quả này được sử dụng làm đầu vào cho hệ thống Hybrid Retrieval, kết hợp tìm kiếm từ khóa và tìm kiếm ngữ nghĩa. Các kết quả sau đó được rerank để chọn ra những điều khoản phù hợp nhất. Cuối cùng, LLM sử dụng các thông tin đã truy xuất để tạo câu trả lời có căn cứ pháp lý.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 7 -->
+      <section>
+        <h2>Thành phần Deep Learning</h2>
+        <div class="grid-2col">
+          <div>
+            <div class="card-title" style="text-align: left;">Bài toán: Phân loại vấn đề pháp lý</div>
+            <ul class="clean-list" style="font-size: 0.75em;">
+              <li>Fine-tune mô hình ngôn ngữ tiếng Việt pretrained</li>
+              <li><b>Input:</b> tình huống pháp lý bằng ngôn ngữ tự nhiên</li>
+              <li><b>Output:</b> một hoặc nhiều nhóm vấn đề pháp lý</li>
+              <li>Xây dựng/curate dataset Tình huống → Vấn đề pháp lý</li>
+              <li>Đánh giá bằng Accuracy, Precision, Recall, F1-score</li>
+            </ul>
+          </div>
+          <div>
+            <div class="card">
+              <div class="flow-step">Tình huống pháp lý</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Vietnamese BERT / PhoBERT</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Biểu diễn ngữ nghĩa [CLS]</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Classification Head</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Vấn đề pháp lý</div>
+              <div style="margin-top: 10px; font-size: 0.65em; background: rgba(255,255,255,0.05); padding: 5px; border-radius: 4px;">
+                Ví dụ: "A lấy điện thoại của B khi B đang ngủ." → <b>Hành vi liên quan đến tài sản</b>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Đây là thành phần Deep Learning chính của dự án. Chúng em dự kiến fine-tune một mô hình ngôn ngữ tiếng Việt pretrained cho bài toán phân loại vấn đề pháp lý. Ví dụ, từ một tình huống mô tả hành vi chiếm đoạt tài sản, mô hình có thể xác định nhóm vấn đề pháp lý liên quan. Thành phần này sẽ được đánh giá bằng các metric tiêu chuẩn của bài toán phân loại.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 8 -->
+      <section>
+        <h2>— Legal RAG & Grounding</h2>
+        <div class="grid-2col">
+          <div>
+            <ul class="clean-list" style="font-size: 0.8em;">
+              <li><b>BM25:</b> tìm kiếm dựa trên từ khóa và thuật ngữ pháp lý chính xác</li>
+              <li><b>Dense Retrieval:</b> tìm kiếm dựa trên sự tương đồng về ngữ nghĩa</li>
+              <li><b>Reranking:</b> sắp xếp lại các kết quả theo mức độ liên quan</li>
+              <li>LLM tạo câu trả lời dựa trên các điều luật đã truy xuất</li>
+              <li>Các thông tin quan trọng phải có nguồn để kiểm chứng</li>
+            </ul>
+          </div>
+          <div>
+            <div class="card">
+              <div class="flow-step">Truy vấn pháp lý</div>
+              <div style="display: flex; gap: 5px; margin: 5px 0;">
+                <div class="flow-step" style="flex: 1; font-size: 0.65em;">BM25<br>(Từ khóa)</div>
+                <div class="flow-step" style="flex: 1; font-size: 0.65em;">Dense Retrieval<br>(Ngữ nghĩa)</div>
+              </div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Kết hợp & Reranking</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">Điều khoản liên quan</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step">LLM / RAG</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="background: var(--accent-color); color: #000;">Câu trả lời có căn cứ</div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Đối với dữ liệu pháp luật, cả tìm kiếm từ khóa và tìm kiếm ngữ nghĩa đều quan trọng. Ví dụ, khi người dùng đề cập chính xác đến một thuật ngữ hoặc số điều luật, BM25 có thể hoạt động tốt. Ngược lại, người dùng thường mô tả tình huống bằng những từ hoàn toàn khác với cách diễn đạt trong văn bản pháp luật. Khi đó dense retrieval giúp tìm các nội dung có ý nghĩa tương đồng. Vì vậy chúng em sử dụng hybrid retrieval.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 9 -->
+      <section>
+        <h2>Kết quả đầu ra dự kiến</h2>
+        <div class="grid-2col">
+          <div>
+            <div class="card-title" style="text-align: left;">Hệ thống sẽ trả lời theo 4 phần:</div>
+            <ol style="font-size: 0.75em; text-align: left; padding-left: 20px; line-height: 1.6;">
+              <li><b>Vấn đề pháp lý:</b> Tình huống liên quan đến vấn đề nào?</li>
+              <li><b>Quy định áp dụng:</b> Văn bản → Điều → Khoản → Điểm</li>
+              <li><b>Mức phạt / cách xử lý:</b> Mức phạt, biện pháp bổ sung/khắc phục.</li>
+              <li><b>Căn cứ pháp lý:</b> Nguồn văn bản để trực tiếp kiểm chứng.</li>
+            </ol>
+          </div>
+          <div>
+            <div class="chat-container">
+              <div class="chat-msg user-msg">
+                👤 <b>NGƯỜI DÙNG:</b><br>"Tôi đi xe máy vượt đèn đỏ..."
+              </div>
+              <div class="chat-msg bot-msg">
+                🤖 <b>TRỢ LÝ PHÁP LUẬT:</b>
+                <div class="bot-section-title">1. Vấn đề pháp lý</div>
+                <div>→ Vi phạm quy định giao thông đường bộ</div>
+                <div class="bot-section-title">2. Quy định áp dụng</div>
+                <div>→ Nghị định 100/2019/NĐ-CP | Điều X, Khoản Y</div>
+                <div class="bot-section-title">3. Mức phạt / cách xử lý</div>
+                <div>→ Phạt tiền từ X đến Y đồng...</div>
+                <div class="bot-section-title">4. 📚 Căn cứ pháp lý</div>
+                <div>→ [Trích dẫn văn bản gốc]</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Đây là dạng kết quả mà người dùng sẽ nhận được. Thay vì chỉ đưa ra một câu trả lời dài từ LLM, hệ thống chia câu trả lời thành các phần rõ ràng: vấn đề pháp lý, quy định áp dụng, mức phạt hoặc cách xử lý và cuối cùng là căn cứ pháp lý. Người dùng có thể kiểm tra lại thông tin dựa trên văn bản gốc.”
+        </aside>
+      </section>
+
+      <!-- SLIDE 10 -->
+      <section>
+        <h2>Đánh giá & Lộ trình 3 tháng</h2>
+        <div class="grid-2col">
+          <div class="card">
+            <div class="card-title">ĐÁNH GIÁ</div>
+            <ul class="clean-list" style="font-size: 0.65em;">
+              <li><b>Deep Learning:</b> Accuracy, Precision, Recall, F1-score</li>
+              <li><b>Retrieval:</b> Recall@K, MRR, nDCG@K</li>
+              <li><b>Câu trả lời cuối:</b> Độ chính xác trích dẫn, Faithfulness, Relevance</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">LỘ TRÌNH 3 THÁNG</div>
+            <div style="font-size: 0.65em; text-align: left;">
+              <div class="flow-step" style="padding: 5px;"><b>Tháng 1:</b> Data + Corpus + Retrieval Baseline</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="padding: 5px;"><b>Tháng 2:</b> Deep Learning + RAG Pipeline</div>
+              <div class="arrow-down">↓</div>
+              <div class="flow-step" style="padding: 5px;"><b>Tháng 3:</b> Evaluation + UI + Deployment</div>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          “Để đảm bảo chất lượng hệ thống, chúng em đánh giá theo từng phần: mô hình phân loại, khả năng truy hồi và chất lượng câu trả lời cuối cùng của RAG. Lộ trình triển khai gồm 3 tháng: tháng thứ nhất dành cho dữ liệu và mô hình retrieval cơ bản, tháng thứ hai phát triển mô hình Deep Learning và RAG, tháng cuối cùng tập trung đánh giá, hoàn thiện giao diện và đóng gói hệ thống.”
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Reveal.js Core JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      width: 1100,
+      height: 700,
+      margin: 0.08,
+      controls: true,
+      progress: true,
+      center: true,
+      hash: true,
+      transition: 'slide'
+    });
+  </script>
+</body>
+</html>
